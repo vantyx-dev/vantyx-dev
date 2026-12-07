@@ -22,6 +22,10 @@
 
 Keys: ML-DSA-65 (FIPS 204) signs every action, SLH-DSA-128s (FIPS 205) signs the vault's birth and key rotations, ML-KEM-768 (FIPS 203) seals the status the vault reads back. Online agents get scoped allowances (daily cap, total cap, expiry, optional fixed recipient); a guardian can only evacuate everything to an address the owner fixed.
 
+### Open source
+
+The contracts, with their 31 tests: **[vantyx-dev/vantyx-contracts](https://github.com/vantyx-dev/vantyx-contracts)**. The desktop app, the companion and the Rust core are in a private repository that [token holders can read](https://vantyxvault.com/holders/).
+
 ### On chain, source-verified
 
 | | Address |
